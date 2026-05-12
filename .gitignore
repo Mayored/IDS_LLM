@@ -1,0 +1,45 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+ids/config/.env
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Runtime datasets and generated artifacts
+data/*
+!data/README.md
+!data/.gitkeep
+!data/sample_*.log
+!data/*sample*
+results/
+logs/
+historian_vector_db/
+
+# Local databases, logs, and temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+*.swp
+!data/sample_*.log
+!data/*sample*
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

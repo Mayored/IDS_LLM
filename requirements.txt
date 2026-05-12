@@ -1,0 +1,14 @@
+# Google Gemini SDK
+google-genai>=1.0.0
+
+# Vector Database
+chromadb>=0.6.0
+
+# Log Processing
+drain3>=0.9.11
+
+# Environment
+python-dotenv>=1.0.0
+
+# Console UI
+rich>=13.0.0
